@@ -6,23 +6,23 @@ class Wavespeed < Formula
   # Standalone executables from the CLI's GitHub Releases: no Node.js needed.
   on_macos do
     on_arm do
-      url "https://github.com/WaveSpeedAI/wavespeed-cli/releases/download/v0.4.38/wavespeed-darwin-arm64"
-      sha256 "94e595d7a7ec0e624574c0d20d1eb31bf28592e5a9b2a7dc962d38ef9d51444b"
+      url "https://github.com/WaveSpeedAI/wavespeed-cli/releases/download/v0.4.40/wavespeed-darwin-arm64"
+      sha256 "5d475e566d8e9bb5e27213548b0d33ede6c12f77940c52876b68aa3be8c57bea"
     end
     on_intel do
-      url "https://github.com/WaveSpeedAI/wavespeed-cli/releases/download/v0.4.38/wavespeed-darwin-x64"
-      sha256 "bfad773055fc323baacaaafccbeb4bae2a08e9319959d32f66fe91c6bf3382dd"
+      url "https://github.com/WaveSpeedAI/wavespeed-cli/releases/download/v0.4.40/wavespeed-darwin-x64"
+      sha256 "7ecb7b1ba68919ebb714deb5228e04f04a2b02b9b8622798f42456c9e5dde5f7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/WaveSpeedAI/wavespeed-cli/releases/download/v0.4.38/wavespeed-linux-arm64"
-      sha256 "cac5463b0fd66e0a6b4d21c53856c74e5e70999448514ddfd06f79e8e296cd0d"
+      url "https://github.com/WaveSpeedAI/wavespeed-cli/releases/download/v0.4.40/wavespeed-linux-arm64"
+      sha256 "60557643c4c449bfd4f67b35e4bcb611f0e16d7a170dcbcf0fd0e0682a46c644"
     end
     on_intel do
-      url "https://github.com/WaveSpeedAI/wavespeed-cli/releases/download/v0.4.38/wavespeed-linux-x64"
-      sha256 "192e763bb2d293824db044e6dca91c8db22d0462dde375665bad40809346b33e"
+      url "https://github.com/WaveSpeedAI/wavespeed-cli/releases/download/v0.4.40/wavespeed-linux-x64"
+      sha256 "2f9b50c0823d270739616c1c6a08e26790a9834414e5a66fc47863dc9a50b257"
     end
   end
 
